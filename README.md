@@ -14,6 +14,12 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://oss.imagine.art/cert/IA-2026-T50-28EAF255">
+    <img src="https://oss.imagine.art/badge/khanashes.svg" alt="ImagineArt Top 50 Certified" />
+  </a>
+</p>
+
 ---
 
 ### 🧠 A bit about me
