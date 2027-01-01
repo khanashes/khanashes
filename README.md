@@ -53,25 +53,11 @@ For over six years, I've built backend systems in production, primarily with Pyt
 <tr><td valign="top"><h3>Voice identification</h3><p>Reducing the cost of speaker inference by optimizing model size, worker memory, container footprint and repeat-inference latency.</p><code>Python</code> <code>PyTorch</code> <code>Inference</code></td><td valign="top"><h3>FlowMesh</h3><p>A unified event fabric exploring cache, work queues and event streams behind a shared interface, with infrastructure and debugging as first-class concerns.</p><a href="https://github.com/khanashes/flowmesh">Explore the repository</a></td></tr>
 </table>
 
-<details>
-<summary><strong>Inside the code-retrieval architecture</strong> — click to expand</summary>
+<h3>Inside the code-retrieval architecture</h3>
 
-```mermaid
-flowchart LR
-    A[Repository] --> B[Local index]
-    B --> C[Semantic retrieval]
-    B --> D[BM25 retrieval]
-    Q[Agent query] --> C
-    Q --> D
-    C --> E[Cross-encoder reranker]
-    D --> E
-    E --> F[Relevant code context]
-    F --> G[Coding agent]
-```
+<p align="center"><img src="./retrieval.svg" width="100%" alt="Hybrid retrieval architecture: repository and query, local index, parallel semantic and lexical retrieval, cross-encoder reranking, relevant context and coding agent." /></p>
 
 The objective is not to feed an agent everything. It is to give it the smallest useful context, with the right evidence, at the right time.
-
-</details>
 
 ### Production systems
 
